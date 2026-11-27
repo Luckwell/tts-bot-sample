@@ -1,0 +1,11 @@
+.env
+open_jtalk-1.11/
+open_jtalk_dic_utf_8-1.11/
+hts_voice_nitech_jp_atr503_m001-1.05/
+hts_engine_API-1.10/
+say
+.vscode/
+.idea/
+*.wav
+htsvoice-tohoku-f01-master/
+mei/
