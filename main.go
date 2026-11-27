@@ -3,11 +3,11 @@ package main
 import (
 	"context"
 	"fmt"
-	"ttsbot/util"
 	"log"
 	"os"
 	"os/signal"
 	"syscall"
+	"ttsbot/util"
 
 	"github.com/bwmarrin/discordgo"
 	"github.com/joho/godotenv"
@@ -31,7 +31,7 @@ func main() {
 	}
 	fmt.Println("Starting...")
 
-	bot.Identify.Intents = discordgo.IntentsGuildMessages | discordgo.IntentsGuilds | discordgo.IntentsGuildVoiceStates
+	bot.Identify.Intents = discordgo.IntentsGuildMessages | discordgo.IntentsGuilds | discordgo.IntentsGuildVoiceStates | discordgo.IntentMessageContent
 	bot.RegisterHandlers(context.Background())
 
 	err = bot.Open()
